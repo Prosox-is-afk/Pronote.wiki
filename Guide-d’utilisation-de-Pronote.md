@@ -14,7 +14,7 @@ Cliquez sur les liens ci-dessous pour accéder aux guides détaillés sur chaque
 2. [Envoyer un mail via Atrium](Envoyer-un-mail-via-Atrium)  
    Découvrez comment utiliser la messagerie Atrium pour communiquer avec vos enseignants.
 
-3. [Cahier de textes : Voir le travail à faire](Cahier-de-textes-:-Voir-le-travail-à-faire)  
+3. [Cahier de textes](Cahier-de-textes)                                  
    Trouvez facilement vos devoirs et travaux assignés dans le cahier de textes.
 
 4. [Consulter les notes et les évaluations](Consulter-les-notes-et-les-évaluations)  
