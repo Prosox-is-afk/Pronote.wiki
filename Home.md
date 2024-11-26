@@ -13,8 +13,8 @@ Cliquez sur les liens ci-dessous pour accéder aux guides d'utilisation :
 2. [Envoyer un mail via Atrium](Envoyer-un-mail-via-Atrium)  
    Apprenez à utiliser la messagerie pour communiquer avec vos enseignants.
 
-3. [Cahier de textes : Voir le travail à faire](Cahier-de-textes-:-Voir-le-travail-à-faire)  
-   Trouvez vos devoirs et travaux assignés grâce au cahier de textes.
+3. [Cahier de textes](Cahier-de-textes)                                  
+   Trouvez facilement vos devoirs et travaux assignés dans le cahier de textes.
 
 4. [Consulter les notes et les évaluations](Consulter-les-notes-et-les-évaluations)  
    Guide pour suivre vos résultats scolaires.
